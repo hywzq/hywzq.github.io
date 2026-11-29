@@ -3,12 +3,12 @@
 window.__SCHOLAR_METRICS__ = {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=tv_6I4YAAAAJ",
-  "updated": "2026-11-29T00:15:14+01:00",
+  "updated": "2026-11-29T06:15:11+01:00",
   "updatedDisplay": "29 November 2026",
   "scholar": {
     "sinceLabel": "Since 2021",
-    "citations": 1411,
-    "citationsSince": 1365,
+    "citations": 1414,
+    "citationsSince": 1368,
     "hIndex": 18,
     "hIndexSince": 18,
     "i10Index": 23,
@@ -23,7 +23,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "A data-model comparison pinpoints Holocene spatiotemporal pattern of East Asian summer monsoon",
-      "citations": 187,
+      "citations": 188,
       "year": 2021
     },
     {
@@ -107,13 +107,13 @@ window.__SCHOLAR_METRICS__ = {
       "year": 2023
     },
     {
-      "title": "Untangling the effects of climate variation and human interference on grassland dynamics in North China",
+      "title": "Quantifying the spatiotemporal changes in evapotranspiration and its components driven by vegetation greening and climate change in the northern foot of yinshan mountain",
       "citations": 17,
       "year": 2024
     },
     {
-      "title": "Quantifying the spatiotemporal changes in evapotranspiration and its components driven by vegetation greening and climate change in the northern foot of yinshan mountain",
-      "citations": 16,
+      "title": "Untangling the effects of climate variation and human interference on grassland dynamics in North China",
+      "citations": 17,
       "year": 2024
     },
     {
@@ -142,6 +142,11 @@ window.__SCHOLAR_METRICS__ = {
       "year": 2023
     },
     {
+      "title": "Quantifying the changes in soil moisture caused by vegetation greening and climate change across different drought gradient in China",
+      "citations": 6,
+      "year": 2026
+    },
+    {
       "title": "Westerlies and monsoon climate systems shape Holocene moisture patterns in the southern Tibetan Plateau: Evidence from aeolian sedimentary records",
       "citations": 6,
       "year": 2025
@@ -155,11 +160,6 @@ window.__SCHOLAR_METRICS__ = {
       "title": "Qiangtang Plateau high pressure system and Indian summer monsoon co-regulated natural dust storm activity on the southern Tibetan Plateau during the Holocene",
       "citations": 6,
       "year": 2025
-    },
-    {
-      "title": "Quantifying the changes in soil moisture caused by vegetation greening and climate change across different drought gradient in China",
-      "citations": 5,
-      "year": 2026
     },
     {
       "title": "Differential vegetation feedback on the global land monsoon system during the mid-Holocene and Last Interglacial",
@@ -295,7 +295,7 @@ window.__SCHOLAR_METRICS__ = {
     "Fewer+basins+will+follow+their+Budyko+curves+under+global+warming+and+fossil-fueled+development": 48,
     "Influence+of+May%E2%80%93June+frontal+precipitation+on+coherent+moisture+pattern+in+east-central+China+since+1793+based+on+tree-ring+data": 4,
     "Linking+moisture+and+near-surface+wind+with+winter+temperature+to+reveal+the+Holocene+climate+evolution+in+arid+Xinjiang+region+of+China": 24,
-    "A+data-model+comparison+pinpoints+Holocene+spatiotemporal+pattern+of+East+Asian+summer+monsoon": 187,
+    "A+data-model+comparison+pinpoints+Holocene+spatiotemporal+pattern+of+East+Asian+summer+monsoon": 188,
     "Holocene+moisture+evolution+and+its+response+to+atmospheric+circulation+recorded+by+aeolian+deposits+in+the+southern+Tibetan+Plateau": 42,
     "Moisture+variation+inferred+from+tree+rings+in+north+central+China+and+its+links+with+the+remote+oceans": 10,
     "Variability+of+mean+temperature+since+1808+A.D.+in+Shennongjia+Mountain+area+inferred+from+tree+ring": 13,
@@ -305,12 +305,12 @@ window.__SCHOLAR_METRICS__ = {
     "Intensifying+negative+asymmetry+in+gross+primary+productivity+response+to+precipitation+anomalies+across+the+northern+hemisphere%3A+evidence+and+drivers": 0,
     "Climate+change+impacts+on+runoff+and+water+conservation+modulated+by+slope+and+artificial+forest+withdrawal+in+tropics": 0,
     "Mechanistic+drivers+and+sustainability+implications+of+ecosystem+service+interactions+in+the+Yinshan+Mountain+Region": 1,
-    "Quantifying+the+changes+in+soil+moisture+caused+by+vegetation+greening+and+climate+change+across+different+drought+gradient+in+China": 5,
+    "Quantifying+the+changes+in+soil+moisture+caused+by+vegetation+greening+and+climate+change+across+different+drought+gradient+in+China": 6,
     "Attributing+the+changes+in+evapotranspiration+and+its+components+to+climatic+factors+and+vegetation+dynamics+in+the+Three-River+Headwaters+Region": 0,
     "Reversal+from+historical+gains+to+future+losses+of+tropical+ecosystem+resilience+under+climate+change": 0,
     "Mechanisms+behind+evapotranspiration+dynamics+in+the+middle+Yellow+River+Basin%3A+Role+of+climate+and+vegetation": 6,
     "Quantifying+the+impact+of+vegetation+greening+on+evapotranspiration+and+its+components+on+the+Tibetan+Plateau": 4,
-    "Quantifying+the+spatiotemporal+changes+in+evapotranspiration+and+its+components+driven+by+vegetation+greening+and+climate+change+in+the+northern+foot+of+Yinshan+Mountain": 16,
+    "Quantifying+the+spatiotemporal+changes+in+evapotranspiration+and+its+components+driven+by+vegetation+greening+and+climate+change+in+the+northern+foot+of+Yinshan+Mountain": 17,
     "Discriminating+the+impacts+of+vegetation+greening+and+climate+change+on+the+changes+in+evapotranspiration+and+transpiration+fraction+over+the+Yellow+River+Basin": 33,
     "Untangling+the+effects+of+climate+variation+and+human+interference+on+grassland+dynamics+in+North+China": 17,
     "Vegetation+response+to+changes+in+climate+across+different+climate+zones+in+China": 99,

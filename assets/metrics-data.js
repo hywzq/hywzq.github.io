@@ -3,12 +3,12 @@
 window.__SCHOLAR_METRICS__ = {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=tv_6I4YAAAAJ",
-  "updated": "2026-12-03T12:15:15+01:00",
+  "updated": "2026-12-03T18:15:15+01:00",
   "updatedDisplay": "03 December 2026",
   "scholar": {
     "sinceLabel": "Since 2021",
-    "citations": 1415,
-    "citationsSince": 1369,
+    "citations": 1416,
+    "citationsSince": 1370,
     "hIndex": 18,
     "hIndexSince": 18,
     "i10Index": 23,
@@ -38,7 +38,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "Vegetation response to changes in climate across different climate zones in China",
-      "citations": 99,
+      "citations": 100,
       "year": 2023
     },
     {
@@ -313,7 +313,7 @@ window.__SCHOLAR_METRICS__ = {
     "Quantifying+the+spatiotemporal+changes+in+evapotranspiration+and+its+components+driven+by+vegetation+greening+and+climate+change+in+the+northern+foot+of+Yinshan+Mountain": 17,
     "Discriminating+the+impacts+of+vegetation+greening+and+climate+change+on+the+changes+in+evapotranspiration+and+transpiration+fraction+over+the+Yellow+River+Basin": 33,
     "Untangling+the+effects+of+climate+variation+and+human+interference+on+grassland+dynamics+in+North+China": 17,
-    "Vegetation+response+to+changes+in+climate+across+different+climate+zones+in+China": 99,
+    "Vegetation+response+to+changes+in+climate+across+different+climate+zones+in+China": 100,
     "Diverse+responses+of+grassland+dynamics+to+climatic+and+anthropogenic+factors+across+the+different+time+scale+in+China": 29,
     "Untangling+the+effects+of+management+measures%2C+climate+and+land+use+cover+change+on+grassland+dynamics+in+the+Qinghai-Tibet+Plateau%2C+China": 35,
     "Spatiotemporal+dynamics+of+China%E2%80%99s+grassland+NPP+and+its+driving+factors": 35,

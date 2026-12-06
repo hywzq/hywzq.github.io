@@ -3,12 +3,12 @@
 window.__SCHOLAR_METRICS__ = {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=tv_6I4YAAAAJ",
-  "updated": "2026-12-06T12:15:14+01:00",
+  "updated": "2026-12-06T18:15:14+01:00",
   "updatedDisplay": "06 December 2026",
   "scholar": {
     "sinceLabel": "Since 2021",
-    "citations": 1416,
-    "citationsSince": 1370,
+    "citations": 1417,
+    "citationsSince": 1371,
     "hIndex": 18,
     "hIndexSince": 18,
     "i10Index": 23,
@@ -48,7 +48,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "Fewer basins will follow their budyko curves under global warming and fossil‐fueled development",
-      "citations": 48,
+      "citations": 49,
       "year": 2022
     },
     {
@@ -292,7 +292,7 @@ window.__SCHOLAR_METRICS__ = {
     "Holocene+forcing+of+aeolian+dust+activity+over+the+Tibetan+Plateau+and+its+surroundings": 36,
     "Spatiotemporal+differences+in+Holocene+climate+change+in+the+Yarlung+Tsangpo+catchment%2C+southern+Tibetan+Plateau%2C+reconstructed+from+two+sandy+loess+sequences": 21,
     "Rapid+retreat+of+the+East+Asian+summer+monsoon+on+the+western+Chinese+loess+Plateau+during+the+middle+to+late+Holocene+and+its+environmental+and+societal+implications": 9,
-    "Fewer+basins+will+follow+their+Budyko+curves+under+global+warming+and+fossil-fueled+development": 48,
+    "Fewer+basins+will+follow+their+Budyko+curves+under+global+warming+and+fossil-fueled+development": 49,
     "Influence+of+May%E2%80%93June+frontal+precipitation+on+coherent+moisture+pattern+in+east-central+China+since+1793+based+on+tree-ring+data": 4,
     "Linking+moisture+and+near-surface+wind+with+winter+temperature+to+reveal+the+Holocene+climate+evolution+in+arid+Xinjiang+region+of+China": 24,
     "A+data-model+comparison+pinpoints+Holocene+spatiotemporal+pattern+of+East+Asian+summer+monsoon": 188,

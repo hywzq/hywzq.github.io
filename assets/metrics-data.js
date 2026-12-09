@@ -3,7 +3,7 @@
 window.__SCHOLAR_METRICS__ = {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=tv_6I4YAAAAJ",
-  "updated": "2026-12-09T00:15:17+01:00",
+  "updated": "2026-12-09T06:15:17+01:00",
   "updatedDisplay": "09 December 2026",
   "scholar": {
     "sinceLabel": "Since 2021",

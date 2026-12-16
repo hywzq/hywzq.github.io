@@ -3,22 +3,22 @@
 window.__SCHOLAR_METRICS__ = {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=tv_6I4YAAAAJ",
-  "updated": "2026-12-10T18:15:17+01:00",
-  "updatedDisplay": "10 December 2026",
+  "updated": "2026-12-16T13:15:31+08:00",
+  "updatedDisplay": "16 December 2026",
   "scholar": {
     "sinceLabel": "Since 2021",
-    "citations": 1417,
-    "citationsSince": 1371,
+    "citations": 1424,
+    "citationsSince": 1377,
     "hIndex": 18,
     "hIndexSince": 18,
-    "i10Index": 23,
-    "i10IndexSince": 23
+    "i10Index": 24,
+    "i10IndexSince": 24
   },
   "works": 51,
   "papers": [
     {
       "title": "Assessing the effects of climate variation and human activities on grassland degradation and restoration across the globe",
-      "citations": 189,
+      "citations": 190,
       "year": 2019
     },
     {
@@ -38,7 +38,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "Vegetation response to changes in climate across different climate zones in China",
-      "citations": 100,
+      "citations": 102,
       "year": 2023
     },
     {
@@ -48,7 +48,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "Fewer basins will follow their budyko curves under global warming and fossil‐fueled development",
-      "citations": 49,
+      "citations": 51,
       "year": 2022
     },
     {
@@ -68,7 +68,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "Northward migration of the East Asian summer monsoon northern boundary during the twenty-first century",
-      "citations": 39,
+      "citations": 40,
       "year": 2022
     },
     {
@@ -122,6 +122,11 @@ window.__SCHOLAR_METRICS__ = {
       "year": 2021
     },
     {
+      "title": "Miocene African topography induces decoupling of Somali Jet and South Asian summer monsoon rainfall",
+      "citations": 10,
+      "year": 2025
+    },
+    {
       "title": "Moisture variation inferred from tree rings in north central China and its links with the remote oceans",
       "citations": 10,
       "year": 2021
@@ -130,11 +135,6 @@ window.__SCHOLAR_METRICS__ = {
       "title": "Changes in the north boundary of the East Asian summer monsoon in interglacials of last 800 ka",
       "citations": 10,
       "year": 2020
-    },
-    {
-      "title": "Miocene African topography induces decoupling of Somali Jet and South Asian summer monsoon rainfall",
-      "citations": 9,
-      "year": 2025
     },
     {
       "title": "Rapid retreat of the East Asian summer monsoon on the western Chinese loess Plateau during the middle to late Holocene and its environmental and societal implications",
@@ -192,9 +192,9 @@ window.__SCHOLAR_METRICS__ = {
       "year": 2026
     },
     {
-      "title": "Modelling the Late Pliocene with AWI-CM3 as a contribution to PlioMIP3 core experiments",
+      "title": "Modeling the Late Pliocene with AWI-CM3 as a contribution to PlioMIP3 core experiments",
       "citations": 1,
-      "year": 2025
+      "year": 2026
     },
     {
       "title": "Paleoclimatic modulation of high-and low-latitude signals in mid-latitude Asian loess since the late Pleistocene",
@@ -277,7 +277,7 @@ window.__SCHOLAR_METRICS__ = {
     "Differential+vegetation+feedback+on+the+global+land+monsoon+system+during+the+Mid-Holocene+and+Last+Interglacial": 5,
     "Westerlies+and+monsoon+climate+systems+shape+Holocene+moisture+patterns+in+the+southern+Tibetan+Plateau%3A+Evidence+from+aeolian+sedimentary+records": 6,
     "Non-negligible+factors+influence+tree-ring-based+temperature+reconstruction+and+comparison+over+mid-latitude+China": 0,
-    "Northward+migration+of+the+East+Asian+summer+monsoon+northern+boundary+during+the+21st+century": 39,
+    "Northward+migration+of+the+East+Asian+summer+monsoon+northern+boundary+during+the+21st+century": 40,
     "Assessing+the+impacts+of+drought+on+net+primary+productivity+of+global+land+biomes+in+different+climate+zones": 107,
     "Changes+in+the+north+boundary+of+the+East+Asian+summer+monsoon+in+interglacials+of+last+800+ka": 10,
     "Dynamic+and+thermodynamic+mechanisms+of+Miocene+South+Asian+summer+monsoon+rainfall+enhancement+driven+by+African+topography+evolution": 0,
@@ -285,14 +285,14 @@ window.__SCHOLAR_METRICS__ = {
     "Greenland+ice+sheet+retreat+intensifies+the+African+monsoon+through+a+polar-tropical+atmospheric+teleconnection": 0,
     "Paleoclimatic+modulation+of+high-+and+low-latitude+signals+in+mid-latitude+Asian+loess+since+the+late+Pleistocene": 0,
     "East+African+uplift+as+a+catalyst+for+Middle+Miocene+faunal+transitions": 4,
-    "Miocene+African+topography+induces+decoupling+of+Somali+Jet+and+South+Asian+summer+monsoon+rainfall": 9,
+    "Miocene+African+topography+induces+decoupling+of+Somali+Jet+and+South+Asian+summer+monsoon+rainfall": 10,
     "Modeling+the+Late+Pliocene+with+AWI-CM3+as+a+contribution+to+PlioMIP3+core+experiments": 1,
     "Qiangtang+Plateau+high+pressure+system+and+Indian+summer+monsoon+co-regulated+natural+dust+storm+activity+on+the+southern+Tibetan+Plateau+during+the+Holocene": 6,
     "Seasonal+to+decadal+variations+of+precipitation+oxygen+isotopes+in+northern+China+linked+to+the+moisture+source": 46,
     "Holocene+forcing+of+aeolian+dust+activity+over+the+Tibetan+Plateau+and+its+surroundings": 36,
     "Spatiotemporal+differences+in+Holocene+climate+change+in+the+Yarlung+Tsangpo+catchment%2C+southern+Tibetan+Plateau%2C+reconstructed+from+two+sandy+loess+sequences": 21,
     "Rapid+retreat+of+the+East+Asian+summer+monsoon+on+the+western+Chinese+loess+Plateau+during+the+middle+to+late+Holocene+and+its+environmental+and+societal+implications": 9,
-    "Fewer+basins+will+follow+their+Budyko+curves+under+global+warming+and+fossil-fueled+development": 49,
+    "Fewer+basins+will+follow+their+Budyko+curves+under+global+warming+and+fossil-fueled+development": 51,
     "Influence+of+May%E2%80%93June+frontal+precipitation+on+coherent+moisture+pattern+in+east-central+China+since+1793+based+on+tree-ring+data": 4,
     "Linking+moisture+and+near-surface+wind+with+winter+temperature+to+reveal+the+Holocene+climate+evolution+in+arid+Xinjiang+region+of+China": 24,
     "A+data-model+comparison+pinpoints+Holocene+spatiotemporal+pattern+of+East+Asian+summer+monsoon": 188,
@@ -313,11 +313,11 @@ window.__SCHOLAR_METRICS__ = {
     "Quantifying+the+spatiotemporal+changes+in+evapotranspiration+and+its+components+driven+by+vegetation+greening+and+climate+change+in+the+northern+foot+of+Yinshan+Mountain": 17,
     "Discriminating+the+impacts+of+vegetation+greening+and+climate+change+on+the+changes+in+evapotranspiration+and+transpiration+fraction+over+the+Yellow+River+Basin": 33,
     "Untangling+the+effects+of+climate+variation+and+human+interference+on+grassland+dynamics+in+North+China": 17,
-    "Vegetation+response+to+changes+in+climate+across+different+climate+zones+in+China": 100,
+    "Vegetation+response+to+changes+in+climate+across+different+climate+zones+in+China": 102,
     "Diverse+responses+of+grassland+dynamics+to+climatic+and+anthropogenic+factors+across+the+different+time+scale+in+China": 29,
     "Untangling+the+effects+of+management+measures%2C+climate+and+land+use+cover+change+on+grassland+dynamics+in+the+Qinghai-Tibet+Plateau%2C+China": 35,
     "Spatiotemporal+dynamics+of+China%E2%80%99s+grassland+NPP+and+its+driving+factors": 35,
-    "Assessing+the+effects+of+climate+variation+and+human+activities+on+grassland+degradation+and+restoration+across+the+globe": 189,
+    "Assessing+the+effects+of+climate+variation+and+human+activities+on+grassland+degradation+and+restoration+across+the+globe": 190,
     "Grassland+dynamics+in+responses+to+climate+variation+and+human+activities+in+China+from+2000+to+2013": 180,
     "Mechanisms+behind+evapotranspiration+dynamics+in+the+middle+Yellow+River+Basin+Role+of+climate+and+vegetation": 6
   },

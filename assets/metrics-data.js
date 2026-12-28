@@ -3,7 +3,7 @@
 window.__SCHOLAR_METRICS__ = {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=tv_6I4YAAAAJ",
-  "updated": "2026-12-28T06:15:28+08:00",
+  "updated": "2026-12-28T12:15:30+08:00",
   "updatedDisplay": "28 December 2026",
   "scholar": {
     "sinceLabel": "Since 2021",
@@ -18,7 +18,7 @@ window.__SCHOLAR_METRICS__ = {
   "papers": [
     {
       "title": "Assessing the effects of climate variation and human activities on grassland degradation and restoration across the globe",
-      "citations": 192,
+      "citations": 191,
       "year": 2019
     },
     {
@@ -43,7 +43,7 @@ window.__SCHOLAR_METRICS__ = {
     },
     {
       "title": "Increased growth of Qinghai spruce in northwestern China during the recent warming hiatus",
-      "citations": 88,
+      "citations": 89,
       "year": 2018
     },
     {
@@ -300,7 +300,7 @@ window.__SCHOLAR_METRICS__ = {
     "Moisture+variation+inferred+from+tree+rings+in+north+central+China+and+its+links+with+the+remote+oceans": 10,
     "Variability+of+mean+temperature+since+1808+A.D.+in+Shennongjia+Mountain+area+inferred+from+tree+ring": 13,
     "Vegetation+history+and+precipitation+changes+in+the+NE+Qinghai-Tibet+Plateau%3A+a+7%2C900-yr+pollen+record+from+Caodalian+Lake": 49,
-    "Increased+growth+of+Qinghai+spruce+in+northwestern+China+during+the+recent+warming+hiatus+period": 88,
+    "Increased+growth+of+Qinghai+spruce+in+northwestern+China+during+the+recent+warming+hiatus+period": 89,
     "Declining+Sensitivity+and+Increasing+Resistance+Time+of+Ecosystem+Water+Use+Efficiency+to+Meteorological+Drought": 1,
     "Intensifying+negative+asymmetry+in+gross+primary+productivity+response+to+precipitation+anomalies+across+the+northern+hemisphere%3A+evidence+and+drivers": 0,
     "Climate+change+impacts+on+runoff+and+water+conservation+modulated+by+slope+and+artificial+forest+withdrawal+in+tropics": 0,
@@ -317,7 +317,7 @@ window.__SCHOLAR_METRICS__ = {
     "Diverse+responses+of+grassland+dynamics+to+climatic+and+anthropogenic+factors+across+the+different+time+scale+in+China": 30,
     "Untangling+the+effects+of+management+measures%2C+climate+and+land+use+cover+change+on+grassland+dynamics+in+the+Qinghai-Tibet+Plateau%2C+China": 35,
     "Spatiotemporal+dynamics+of+China%E2%80%99s+grassland+NPP+and+its+driving+factors": 35,
-    "Assessing+the+effects+of+climate+variation+and+human+activities+on+grassland+degradation+and+restoration+across+the+globe": 192,
+    "Assessing+the+effects+of+climate+variation+and+human+activities+on+grassland+degradation+and+restoration+across+the+globe": 191,
     "Grassland+dynamics+in+responses+to+climate+variation+and+human+activities+in+China+from+2000+to+2013": 180,
     "Mechanisms+behind+evapotranspiration+dynamics+in+the+middle+Yellow+River+Basin+Role+of+climate+and+vegetation": 6
   },
